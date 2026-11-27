@@ -1,0 +1,22 @@
+<?xml version='1.0'?>
+<Obfuscator>
+  <Var name="InPath" value="d:\SteamLibrary\steamapps\common\SkerRitualBepInEx\moved bepinex\Source\SkerPortableLoader\Engine\bin\Release\net6.0" />
+  <Var name="OutPath" value="d:\SteamLibrary\steamapps\common\SkerRitualBepInEx\moved bepinex\Source\SkerPortableLoader\Engine\Obfuscated" />
+  <Var name="KeepPublicApi" value="false" />
+  <Var name="HidePrivateApi" value="true" />
+  <Var name="RenameProperties" value="true" />
+  <Var name="RenameEvents" value="true" />
+  <Var name="RenameFields" value="true" />
+  <Var name="ReuseNames" value="true" />
+  <Var name="UseUnicodeNames" value="false" />
+  <Var name="HideStrings" value="true" />
+  <Var name="OptimizeMethods" value="true" />
+
+  <AssemblySearchPath path="d:\SteamLibrary\steamapps\common\SkerRitualBepInEx\moved bepinex\Source\SkerPortableLoader\StagingPackage\Runtime" />
+  <AssemblySearchPath path="d:\SteamLibrary\steamapps\common\SkerRitualBepInEx\moved bepinex\Source\SkerPortableLoader\StagingPackage\Runtime\interop" />
+  <AssemblySearchPath path="d:\SteamLibrary\steamapps\common\SkerRitualBepInEx\moved bepinex\Source\SkerPortableLoader\StagingPackage\Runtime\dotnet" />
+
+  <Module file="$(InPath)\SkerCatacombsEngine.dll">
+    <SkipType name="Doorstop.Entrypoint" skipMethods="true" />
+  </Module>
+</Obfuscator>

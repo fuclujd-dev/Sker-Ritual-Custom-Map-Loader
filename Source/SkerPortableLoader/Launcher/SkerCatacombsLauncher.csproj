@@ -1,0 +1,16 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>SkerCatacombsLauncher</AssemblyName>
+    <Version>1.6.1</Version>
+    <FileVersion>1.6.1.0</FileVersion>
+    <AssemblyTitle>Sker Custom Maps Launcher</AssemblyTitle>
+    <Product>Sker Custom Maps Launcher</Product>
+    <Company>Sker Custom Maps Community</Company>
+    <Description>Portable custom map launcher for Sker Ritual.</Description>
+    <Copyright>Copyright (c) 2026 Sker Custom Maps Community</Copyright>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+</Project>

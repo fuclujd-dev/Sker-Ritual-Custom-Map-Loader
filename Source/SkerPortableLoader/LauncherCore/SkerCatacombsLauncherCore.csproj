@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Library</OutputType>
+    <TargetFramework>net48</TargetFramework>
+    <LangVersion>latest</LangVersion>
+    <AssemblyName>SkerCatacombsCore</AssemblyName>
+    <Version>1.6.1</Version>
+    <FileVersion>1.6.1.0</FileVersion>
+    <AssemblyTitle>Sker Catacombs Map Loader Core</AssemblyTitle>
+    <Product>Sker Catacombs Custom Map Loader</Product>
+    <Company>Sker Catacombs Community</Company>
+    <Description>Standalone custom map loader runtime manager for Sker Ritual.</Description>
+    <Copyright>Copyright (c) 2026 Sker Catacombs Community</Copyright>
+    <Nullable>disable</Nullable>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System.IO.Compression" />
+    <Reference Include="System.IO.Compression.FileSystem" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="..\StagingPackage\runtime_assets.zip">
+      <LogicalName>SkerCatacombs.RuntimeAssets.zip</LogicalName>
+    </EmbeddedResource>
+  </ItemGroup>
+</Project>

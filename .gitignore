@@ -1,0 +1,27 @@
+# Build outputs
+bin/
+obj/
+Obfuscated/
+*.dll
+*.exe
+*.pak
+*.zip
+*.skermap
+*.bundle
+*.log
+
+# Unity caches
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+[Uu]ser[Ss]ettings/
+.vs/
+*.csproj
+!Source/SkerPortableLoader/**/*.csproj
+*.sln
+
+# Staging / copyrighted game assemblies
+Source/SkerPortableLoader/StagingPackage/

@@ -1,0 +1,16 @@
+<?xml version='1.0'?>
+<Obfuscator>
+  <Var name="InPath" value="d:\SteamLibrary\steamapps\common\SkerRitualBepInEx\moved bepinex\Source\SkerPortableLoader\Launcher\bin\Release\net48" />
+  <Var name="OutPath" value="d:\SteamLibrary\steamapps\common\SkerRitualBepInEx\moved bepinex\Source\SkerPortableLoader\Launcher\Obfuscated" />
+  <Var name="KeepPublicApi" value="false" />
+  <Var name="HidePrivateApi" value="true" />
+  <Var name="RenameProperties" value="true" />
+  <Var name="RenameEvents" value="true" />
+  <Var name="RenameFields" value="true" />
+  <Var name="ReuseNames" value="true" />
+  <Var name="UseUnicodeNames" value="false" />
+  <Var name="HideStrings" value="false" />
+  <Var name="OptimizeMethods" value="true" />
+
+  <Module file="$(InPath)\SkerCatacombsLauncher.exe" />
+</Obfuscator>
